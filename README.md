@@ -24,7 +24,9 @@ Building AI products, communities, and learning ecosystems.
 
 ## Support AI Anytime
 
-If our tutorials and open-source projects help you, you can support the work with Bitcoin (BTC):
+<img height="36" alt="Bitcoin" src="https://img.shields.io/badge/Bitcoin-F7931A?logo=bitcoin&logoColor=white&style=for-the-badge"/>
+
+If our tutorials and open-source projects help you, you can support the work with **Bitcoin (BTC)**:
 
 ```
 bc1qsneqznxpzyxzzv006jthz4c8v8h5cs57myw342
