@@ -22,6 +22,16 @@ Building AI products, communities, and learning ecosystems.
 - 🤖 Built and Open-Sourced AI
 - 🌍 Community Members Across Multiple Countries
 
+## Support AI Anytime
+
+If our tutorials and open-source projects help you, you can support the work with Bitcoin (BTC):
+
+```
+bc1qsneqznxpzyxzzv006jthz4c8v8h5cs57myw342
+```
+
+Please send only BTC on the Bitcoin network to this address.
+
 ### ✍️ Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
