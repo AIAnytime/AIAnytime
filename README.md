@@ -16,7 +16,7 @@ Building AI products, communities, and learning ecosystems.
 ## AI Anytime Impact
 
 - 🎥 900+ AI Tutorials Published on YT
-- 👥 100,000+ AI Learners Reached
+- 👥 5 Lakh+ (500,000+) AI Learners Reached
 - 300+ GitHub Repo
 - 🏫 Conducted AI Workshops & FDPs Across Universities/Academia
 - 🤖 Built and Open-Sourced AI
